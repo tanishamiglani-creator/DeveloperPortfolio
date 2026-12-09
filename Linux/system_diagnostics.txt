@@ -1,0 +1,109 @@
+==========================================
+LINUX SYSTEM DIAGNOSTICS REPORT
+Generated on: Wed Dec  9 06:30:12 UTC 2026
+==========================================
+
+--- 1. OS & KERNEL INFO (uname -a) ---
+Linux DESKTOP-9VB8F1S 6.18.40.1-microsoft-standard-WSL2 #1 SMP PREEMPT_DYNAMIC Fri Jul 31 22:12:15 UTC 2026 x86_64 GNU/Linux
+
+--- 2. OS RELEASE (lsb_release -a) ---
+Distributor ID:	Ubuntu
+Description:	Ubuntu 26.04.1 LTS
+Release:	26.04
+Codename:	resolute
+
+--- 3. CPU ARCHITECTURE (lscpu) ---
+Architecture:                            x86_64
+CPU op-mode(s):                          32-bit, 64-bit
+Address sizes:                           39 bits physical, 48 bits virtual
+Byte Order:                              Little Endian
+CPU(s):                                  4
+On-line CPU(s) list:                     0-3
+Vendor ID:                               GenuineIntel
+Model name:                              Intel(R) Core(TM) i5-5300U CPU @ 2.30GHz
+CPU family:                              6
+Model:                                   61
+Thread(s) per core:                      2
+Core(s) per socket:                      2
+Socket(s):                               1
+Stepping:                                4
+BogoMIPS:                                4589.37
+Flags:                                   fpu vme de pse tsc msr pae mce cx8 apic sep mtrr pge mca cmov pat pse36 clflush mmx fxsr sse sse2 ss ht syscall nx pdpe1gb rdtscp lm arch_perfmon rep_good nopl xtopology cpuid tsc_known_freq pni pclmulqdq ssse3 fma cx16 pdcm pcid sse4_1 sse4_2 movbe popcnt aes xsave avx f16c rdrand hypervisor lahf_lm abm 3dnowprefetch pti ssbd ibrs ibpb stibp fsgsbase bmi1 hle avx2 smep bmi2 erms invpcid rtm rdseed adx smap xsaveopt md_clear flush_l1d arch_capabilities
+Hypervisor vendor:                       Microsoft
+Virtualization type:                     full
+L1d cache:                               64 KiB (2 instances)
+L1i cache:                               64 KiB (2 instances)
+L2 cache:                                512 KiB (2 instances)
+L3 cache:                                3 MiB (1 instance)
+NUMA node(s):                            1
+NUMA node0 CPU(s):                       0-3
+Vulnerability Gather data sampling:      Not affected
+Vulnerability Ghostwrite:                Not affected
+Vulnerability Indirect target selection: Mitigation; Aligned branch/return thunks
+Vulnerability Itlb multihit:             KVM: Mitigation: VMX unsupported
+Vulnerability L1tf:                      Mitigation; PTE Inversion
+Vulnerability Mds:                       Mitigation; Clear CPU buffers; SMT Host state unknown
+Vulnerability Meltdown:                  Mitigation; PTI
+Vulnerability Mmio stale data:           Not affected
+Vulnerability Old microcode:             Not affected
+Vulnerability Reg file data sampling:    Not affected
+Vulnerability Retbleed:                  Not affected
+Vulnerability Spec rstack overflow:      Not affected
+Vulnerability Spec store bypass:         Mitigation; Speculative Store Bypass disabled via prctl
+Vulnerability Spectre v1:                Mitigation; usercopy/swapgs barriers and __user pointer sanitization
+Vulnerability Spectre v2:                Mitigation; Retpolines; IBPB conditional; IBRS_FW; STIBP conditional; RSB filling; PBRSB-eIBRS Not affected; BHI Retpoline
+Vulnerability Srbds:                     Unknown: Dependent on hypervisor status
+Vulnerability Tsa:                       Not affected
+Vulnerability Tsx async abort:           Mitigation; Clear CPU buffers; SMT Host state unknown
+Vulnerability Vmscape:                   Not affected
+
+--- 4. MEMORY USAGE (free -h) ---
+               total        used        free      shared  buff/cache   available
+Mem:           5.6Gi       458Mi       5.2Gi       4.0Mi       175Mi       5.2Gi
+Swap:          2.0Gi          0B       2.0Gi
+
+--- 5. DISK SPACE (df -h) ---
+Filesystem      Size  Used Avail Use% Mounted on
+none            2.9G     0  2.9G   0% /usr/lib/modules/6.18.40.1-microsoft-standard-WSL2
+none            2.9G  4.0K  2.9G   1% /mnt/wsl
+drivers         211G  190G   22G  90% /usr/lib/wsl/drivers
+/dev/sdd       1007G  1.3G  955G   1% /
+none            2.9G   32K  2.9G   1% /mnt/wslg
+none            2.9G     0  2.9G   0% /usr/lib/wsl/lib
+rootfs          2.9G  3.3M  2.9G   1% /init
+none            2.9G  496K  2.9G   1% /run
+none            2.9G     0  2.9G   0% /run/lock
+none            2.9G     0  2.9G   0% /run/shm
+none            2.9G   80K  2.9G   1% /mnt/wslg/versions.txt
+none            2.9G   80K  2.9G   1% /mnt/wslg/doc
+C:\             211G  190G   22G  90% /mnt/c
+D:\             250G   90G  161G  36% /mnt/d
+tmpfs           2.9G     0  2.9G   0% /tmp
+none            1.0M     0  1.0M   0% /run/credentials/systemd-journald.service
+none            1.0M     0  1.0M   0% /run/credentials/systemd-resolved.service
+none            1.0M     0  1.0M   0% /run/credentials/getty@tty1.service
+tmpfs           578M   12K  578M   1% /run/user/0
+tmpfs           578M   12K  578M   1% /run/user/1000
+
+--- 6. BLOCK DEVICES (lsblk) ---
+NAME MAJ:MIN RM   SIZE RO TYPE MOUNTPOINTS
+sda    8:0    0 722.9M  1 disk 
+sdb    8:16   0  96.5M  1 disk 
+sdc    8:32   0     2G  0 disk [SWAP]
+sdd    8:48   0     1T  0 disk /mnt/wslg/distro
+                               /
+
+--- 7. SYSTEM UPTIME (uptime) ---
+ 06:30:12 up 27 min,  2 users,  load average: 0.30, 0.17, 0.18
+
+--- 8. TOP PROCESSES BY MEMORY ---
+USER         PID %CPU %MEM    VSZ   RSS TTY      STAT START   TIME COMMAND
+root         297  0.0  0.5 123464 32696 ?        Ssl  06:06   0:00 /usr/bin/python3 /usr/share/unattended-upgrades/unattended-upgrade-shutdown --wait-for-signal
+root         224  0.0  0.5  44096 29868 ?        Ss   06:06   0:00 /usr/bin/python3 /usr/bin/networkd-dispatcher --run-startup-triggers
+root          88  0.0  0.2  50400 17128 ?        S<s  06:06   0:00 /usr/lib/systemd/systemd-journald
+root           1  0.2  0.2  24492 15776 ?        Ss   06:05   0:04 /sbin/init
+systemd+     134  0.0  0.2  22416 14584 ?        Ss   06:06   0:00 /usr/lib/systemd/systemd-resolved
+tanisha      850  0.0  0.2  22352 13708 ?        Ss   06:09   0:00 /usr/lib/systemd/systemd --user
+root         532  0.0  0.2  22516 13488 ?        Ss   06:06   0:00 /usr/lib/systemd/systemd --user
+root         145  0.0  0.2  34676 11996 ?        Ss   06:06   0:00 /usr/lib/systemd/systemd-udevd
+_chrony      270  0.0  0.1  23876 11460 ?        S    06:06   0:00 /usr/sbin/chronyd -n -F 1 -x
